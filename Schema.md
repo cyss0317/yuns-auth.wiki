@@ -10,8 +10,8 @@
 | **location_id**    | number        |
 | **job_title**      | string        |
 | **duty**           | front or back |
-| **manager          | boolean       |
-| **employer         | boolean       |
+| **manager**        | boolean       |
+| **employer**       | boolean       |
 
 ## Location
 | **property**    |  **type**  |
