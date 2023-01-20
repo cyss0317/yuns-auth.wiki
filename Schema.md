@@ -33,20 +33,23 @@
 | **property**    |  **type**  |
 |-----------------|------------|
 | **id**          | number     |
+| **name**        | string     |
 | **year_id**     | number     |
 
 ## Day
 | **property**    |  **type**  |
 |-----------------|------------|
 | **id**          | number     |
+| **name**        | string     |
 | **month_id**    | number     |
 
 ## Shift
 | **property**    |  **type**  |
 |-----------------|------------|
-| **id**          | **number   |
+| **id**          | number     |
 | **employee_id** | number     |
 | **start**       | time       |
+| **break**       | number     |
 | **finish**      | time       |
 | **day_id**      | number     |
 
