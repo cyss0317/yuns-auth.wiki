@@ -3,6 +3,8 @@
 |--------------------|---------------|
 | **first_name**     | string        |
 | **last_name**      | string        |
+| **email**          | string        |
+| **phone**          | string        |
 | **day_preference** | string        |
 | **proficiency**    | number        |
 | **location_id**    | number        |
