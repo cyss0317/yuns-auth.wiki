@@ -22,20 +22,20 @@
 ## Year
 | **property**    |  **type**  |
 |-----------------|------------|
-| **id**.         | number     |
+| **id**          | number     |
 | **location_id** | number     |
 
 ## Month
 | **property**    |  **type**  |
 |-----------------|------------|
-|   **id**        | number     |
-|   **year_id**   | number     |
+| **id**          | number     |
+| **year_id**     | number     |
 
 ## Day
 | **property**    |  **type**  |
 |-----------------|------------|
-|   **id**        | number     |
-|   **month_id**  | number     |
+| **id**          | number     |
+| **month_id**    | number     |
 
 ## Shift
 | **property**    |  **type**  |
