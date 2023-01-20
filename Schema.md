@@ -1,4 +1,4 @@
-## Employee
+## User(Employee / Employer)
 | **property**       | **type**      |
 |--------------------|---------------|
 | **first_name**     | string        |
@@ -8,15 +8,26 @@
 | **location_id**    | number        |
 | **job_title**      | string        |
 | **duty**           | front or back |
+| **manager          | boolean       |
+| **employer         | boolean       |
 
-
-## Employer
+## Location
+| **property**    |  **type**  |
+|-----------------|------------|
+| **id**          | number     |
+| **user_id**     | number     |
 
 ## Year
+| **property**    |  **type**  |
+|-----------------|------------|
+| **id**.         | number     |
+| **location_id** | number     |
 
 ## Month
-
-## Week
+| **property**    |  **type**  |
+|-----------------|------------|
+|   **id**        | number     |
+|   **year_id**   | number     |
 
 ## Day
 | **property**    |  **type**  |
