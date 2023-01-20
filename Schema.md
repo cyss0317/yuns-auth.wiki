@@ -14,16 +14,20 @@
 | **employer**       | boolean       |
 
 ## Location
-| **property**    |  **type**  |
-|-----------------|------------|
-| **id**          | number     |
-| **user_id**     | number     |
+| **property**        |  **type**  |
+|---------------------|------------|
+| **id**              | number     |
+| **user_id**         | number     |
+| **address**         | number     |
+| **front_minimum**   | number     |
+| **back_minimum**    | number     |
 
 ## Year
 | **property**    |  **type**  |
 |-----------------|------------|
 | **id**          | number     |
 | **location_id** | number     |
+| **user_id**     | number     |
 
 ## Month
 | **property**    |  **type**  |
