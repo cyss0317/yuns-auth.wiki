@@ -18,7 +18,7 @@
 |---------------------|------------|
 | **id**              | number     |
 | **user_id**         | number     |
-| **address**         | number     |
+| **address**         | string     |
 | **front_minimum**   | number     |
 | **back_minimum**    | number     |
 
