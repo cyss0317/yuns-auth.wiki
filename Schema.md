@@ -43,14 +43,24 @@
 | **name**        | string     |
 | **month_id**    | number     |
 
+## Preferred-Day
+| **property**    |  **type**  |
+|-----------------|------------|
+| **id**          | number     |
+| **name**        | string     |
+| **user_id**     | number     |
+| **day**         | string     |
+| **start**       | datetime   |
+| **end**         | datetime   |
+
 ## Shift
 | **property**    |  **type**  |
 |-----------------|------------|
 | **id**          | number     |
 | **employee_id** | number     |
-| **start**       | time       |
+| **start**       | datetime   |
 | **break**       | number     |
-| **finish**      | time       |
+| **finish**      | datetime   |
 | **day_id**      | number     |
 
 
