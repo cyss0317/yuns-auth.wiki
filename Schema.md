@@ -5,19 +5,26 @@
 | **last_name**      | string        |
 | **email**          | string        |
 | **phone**          | string        |
-| **day_preference** | string        |
+| **total_hours**    | number        |
 | **proficiency**    | number        |
-| **location_id**    | number        |
 | **job_title**      | string        |
 | **duty**           | front or back |
 | **manager**        | boolean       |
 | **employer**       | boolean       |
+| **location_id**    | Array<number> | 
+
+## Job
+| **property**       | **type**      |
+|--------------------|---------------|
+| **title**          | string        |
+| **pay_rate**       | number        |
+| **user_id**        | number        |
+
 
 ## Location
 | **property**        |  **type**  |
 |---------------------|------------|
 | **id**              | number     |
-| **user_id**         | number     |
 | **address**         | string     |
 | **front_minimum**   | number     |
 | **back_minimum**    | number     |
