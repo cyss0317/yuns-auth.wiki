@@ -7,10 +7,8 @@
 | **phone**          | string        |
 | **total_hours**    | number        |
 | **proficiency**    | number        |
-| **job_title**      | string        |
+| **job_id**         | number        |
 | **duty**           | front or back |
-| **manager**        | boolean       |
-| **employer**       | boolean       |
 | **location_id**    | Array<number> | 
 
 ## Job
