@@ -5,10 +5,9 @@
 | **last_name**      | string        |
 | **email**          | string        |
 | **phone**          | string        |
+| **session_token**  | string        |
+| **password_digest**| string        |
 | **total_hours**    | number        |
-| **proficiency**    | number        |
-| **job_id**         | number        |
-| **duty**           | front or back |
 | **location_id**    | Array<number> | 
 
 ## Job
@@ -17,6 +16,8 @@
 | **title**          | string        |
 | **pay_rate**       | number        |
 | **user_id**        | number        |
+| **proficiency**    | number        |
+| **duty**           | front or back |
 
 
 ## Location
