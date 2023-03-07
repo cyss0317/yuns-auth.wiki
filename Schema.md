@@ -9,6 +9,18 @@
 | **password_digest**| string        |
 | **total_hours**    | number        |
 | **location_id**    | Array<number> | 
+| **org_id**         | number        |
+
+## Organization
+| **property**       | **type**      |
+|--------------------|---------------|
+| **name**           | string        |
+| **id**             | number        |
+| **street_address** | string        |
+| **state**          | string        |
+| **city**           | string        |
+| **phone**          | string        |
+
 
 ## Job
 | **property**       | **type**      |
